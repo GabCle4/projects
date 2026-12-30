@@ -1,0 +1,63 @@
+﻿<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מדריך טיולים חכם לתל אביב</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+<section id="geo" aria-label="מפת תל אביב">
+<div id="map"></div><p id="mapStatus" role="status">המפה נטענת…</p>
+</section>
+<aside>
+<header><span class="brand" dir="ltr">TLV ✦</span><h1>מדריך טיולים חכם לתל אביב</h1></header>
+<p>בחרו מקום או שאלו את המדריך, והמפה תגיע אליו.</p>
+<div id="answer" role="status">מה מתחשק לכם היום? אפשר לשאול למשל איפה כדאי לטייל עם ילדים.</div>
+<form id="chat"><input id="question" aria-label="שאלה למדריך" placeholder="מה תרצו לשאול?" required autocomplete="off"><button>שאלו</button></form>
+<nav aria-label="סינון מקומות"></nav>
+<div id="list"></div>
+<button id="change">⚙ החלפת מפתחות</button>
+</aside>
+</main>
+<dialog aria-labelledby="welcome">
+<div class="card">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+<rect width="400" height="560" fill="#95dcee"/>
+<circle cx="115" cy="174" r="77" fill="#ffda53"/>
+<path fill="none" stroke="#17396b" stroke-width="4" stroke-linecap="round" d="M170 92q14-4 21 8q6-13 20-12M228 132q10-4 17 5q5-10 16-9"/>
+<path fill="#4b98bd" d="M0 323v-45h60v-30h30v45h52v-72h43v49h18v-83h44v82h31V156h53v80h69v105Z"/>
+<path fill="none" stroke="#d6f4f8" stroke-width="23" stroke-dasharray="5 8" d="M226 200v78M300 173v87M164 233v60"/>
+<path fill="#fff6df" d="M98 337v-40h90v-26h57v-29q0-15 19-15h136v111Z"/>
+<path stroke="#235586" stroke-width="9" d="M265 248h135M265 270h135M206 292h194M117 316h283"/>
+<path fill="#14bcb9" d="M0 333H400V560H0Z"/>
+<path stroke="#b2fff5" stroke-width="4" d="M0 356h80m35 0h53M55 391h107M0 426h82m-55 38h68"/>
+<path fill="#ffda87" stroke="#fff6df" stroke-width="9" d="M-12 545Q118 392 414 361V580H-12Z"/>
+<path fill="none" stroke="#142f5a" stroke-width="13" d="M349 495Q309 346 352 202"/>
+<path fill="#142f5a" d="M350 212Q282 144 227 224Q294 201 350 212Q262 209 265 291Q302 232 350 212Q317 118 265 121Q311 145 350 212Q342 112 424 110Q381 146 350 212Q403 150 444 232Q399 201 350 212Q416 219 388 287Q379 239 350 212"/>
+<path stroke="#17396b" stroke-width="6" d="M175 421l22 95"/>
+<path fill="#ef5046" d="M81 449Q136 333 261 403Z"/>
+<path fill="#fff6df" d="M127 437Q139 397 159 390Q193 393 217 414Z"/>
+</svg>
+</div>
+<form id="keys">
+<button type="button" id="close" aria-label="סגירה" hidden>×</button>
+<strong class="eyebrow">מדריך טיולים חכם לתל אביב</strong>
+<h2 id="welcome">ברוכים הבאים</h2>
+<p>מדביקים שני מפתחות ומתחילים</p>
+<label for="mapsKey">מפתח למפה</label>
+<div class="row"><input id="mapsKey" type="password" dir="ltr" autocomplete="off" placeholder="הדביקו כאן"><a href="https://developers.google.com/maps/demo-key" target="_blank" rel="noopener noreferrer">להביא מפתח ↗</a></div>
+<small id="mapError" role="alert"></small>
+<label for="chatKey">מפתח לצ'אט</label>
+<div class="row"><input id="chatKey" type="password" dir="ltr" autocomplete="off" placeholder="הדביקו כאן"><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">להביא מפתח ↗</a></div>
+<small id="chatError" role="alert"></small>
+<small id="error" role="alert"></small>
+<button class="start">מתחילים ←</button>
+<footer>המפתחות נשמרים בדפדפן הזה. השתמשו במכשיר אישי.</footer>
+</form>
+</div>
+</dialog>
+</body></html>
